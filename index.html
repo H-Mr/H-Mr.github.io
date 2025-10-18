@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-key="home_title">H-Mr的主页</title>
+    <link rel="stylesheet" href="assets/css/output.css">
+</head>
+<body class="flex flex-col min-h-screen bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50">
+
+<!-- Header - 现代化美化版 -->
+<header class="page-header bg-white/70 backdrop-blur-md shadow-lg border-b border-gray-200/50 sticky top-0 z-50 w-full transition-all duration-300">
+    <div class="header-container container mx-auto flex items-center justify-between h-20 sm:h-24 px-4 sm:px-6 lg:px-8">
+        
+        <!-- Logo区域 - 增强视觉效果 -->
+        <a href="index.html" class="logo-link group flex items-center space-x-3 transition-all duration-300">
+            <!-- Logo图标（可选：替换为实际logo图片） -->
+            <div class="logo-icon w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-indigo-600 to-purple-600 flex items-center justify-center shadow-lg transform group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                <span class="text-white text-xl sm:text-2xl font-bold">H</span>
+            </div>
+            
+            <!-- Logo文字 -->
+            <div class="logo-text">
+                <span class="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent group-hover:from-purple-600 group-hover:to-pink-600 transition-all duration-300" data-lang-key="header_home_link_index">H-Mr的主页</span>
+                <div class="text-xs text-gray-500 font-medium hidden sm:block">Personal Space</div>
+            </div>
+        </a>
+
+        <!-- 右侧操作区 -->
+        <div class="header-actions flex items-center space-x-4">
+              <!-- Right: Navigation -->
+            <nav class="flex items-center gap-3 flex-shrink-0">
+                <!-- 首页按钮 -->
+                <a href="notes.html" class="flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-gray-200 bg-white hover:bg-gray-50 text-gray-700 hover:text-gray-900 transition-all text-sm font-medium">
+                    <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                    </svg>
+                    <span class="hidden md:inline whitespace-nowrap">学习笔记</span>
+                </a>
+
+                <!-- 笔记按钮 -->
+                <a href="projects.html" class="flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-gray-200 bg-white hover:bg-gray-50 text-gray-700 hover:text-gray-900 transition-all text-sm font-medium">
+                    <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                    <span class="whitespace-nowrap">项目展示</span>
+                </a>
+            </nav>
+        </div>
+</header>
+
+<!-- Main Content - flex-grow确保占据剩余空间 -->
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+<!-- 个人信息卡片区 - 左右分栏版 -->
+<section class="hero-card-section max-w-7xl mx-auto mb-16 sm:mb-20 px-4">
+    <div class="hero-card card-floating">
+        
+        <!-- 左右分栏容器 -->
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+            
+            <!-- ========== 左侧：个人信息 + 联系方式 ========== -->
+            <div class="lg:col-span-2 flex flex-col items-center lg:items-start space-y-6">
+                
+                <!-- 头像 -->
+                <div class="avatar-wrapper relative">
+                    <div class="relative w-40 h-40 sm:w-48 sm:h-48 rounded-full overflow-hidden shadow-xl border-4 border-indigo-100">
+                        <img src="assets/img/avatar.jpg" alt="个人头像" class="w-full h-full object-cover">
+                    </div>
+                    <!-- 在线状态 -->
+                    <div class="absolute bottom-2 right-2 w-4 h-4 bg-green-500 border-2 border-white rounded-full"></div>
+                </div>
+
+                <!-- 姓名 + 职业 -->
+                <div class="text-center lg:text-left">
+                    <h1 class="text-4xl sm:text-5xl font-bold mb-2 text-gray-900" data-lang-key="hero_name">
+                        H-Mr
+                    </h1>
+                    <p class="text-lg text-gray-600 font-medium" data-lang-key="hero_bio">
+                       AI Agent 应用开发者 | 后端开发者
+                    </p>
+                </div>
+
+                <!-- 问候徽章 -->
+                <div class="greeting">
+                    <span class="inline-block px-4 py-2 bg-indigo-50 text-indigo-700 rounded-full text-sm font-medium">
+                        👋 欢迎来到我的空间
+                    </span>
+                </div>
+
+                <!-- 分隔线 -->
+                <div class="w-full h-px bg-gray-200 my-2"></div>
+
+                <!-- 联系方式 -->
+                <div class="contact-info space-y-3 w-full">
+                    
+                    <!-- 邮箱 -->
+                    <a href="mailto:487803149@qq.com" class="contact-item group flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center group-hover:bg-indigo-100 transition-colors">
+                            <svg class="w-5 h-5 text-gray-600 group-hover:text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <div class="text-xs text-gray-500">邮箱</div>
+                            <div class="text-sm font-medium text-gray-900">487803149@qq.com</div>
+                        </div>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/h-mr" target="_blank" class="contact-item group flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 transition-colors">
+                        <div class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center group-hover:bg-indigo-100 transition-colors">
+                            <svg class="w-5 h-5 text-gray-600 group-hover:text-indigo-600" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <div class="text-xs text-gray-500">GitHub</div>
+                            <div class="text-sm font-medium text-gray-900">@H-Mr</div>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- ========== 右侧：个人简介 + 技术标签 ========== -->
+            <div class="lg:col-span-3 flex flex-col justify-center space-y-8">
+                
+                <!-- 个人简介标题 -->
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+                        <span class="w-1 h-6 bg-indigo-600 rounded-full"></span>
+                        关于我
+                    </h2>
+                    
+                    <!-- 简介内容 -->
+                    <div class="prose prose-lg max-w-none">
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            热爱编程与创造，专注于 Web 开发和开源项目。相信技术可以改变世界，代码可以传递思想。
+                        </p>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            在这里，我记录学习旅程、分享技术见解、展示项目实践。希望我的经验能为你带来启发。
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                            💡 <strong>座右铭</strong>：保持好奇，持续学习，用代码创造价值。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 技术标签区域 -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                        </svg>
+                        技术栈
+                    </h3>
+                    
+                    <!-- 技能标签 -->
+                    <div class="skills-tags flex flex-wrap gap-3">
+                        <span class="skill-tag">LangChain</span>
+                        <span class="skill-tag">LangGraph</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">SpringBoot</span>
+                        <span class="skill-tag">MyBatis</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Git</span>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- 探索区域 - 简化版 -->
+<section class="explore-section py-16 sm:py-20 my-16 sm:my-20">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-4xl">
+        
+        <!-- 主标题 - 移除渐变动画 -->
+        <h2 class="explore-title mb-6" data-lang-key="explore_title">
+            欢迎探索我的空间
+        </h2>
+
+        <!-- 装饰线 - 简化 -->
+        <div class="flex items-center justify-center gap-4 mb-12">
+            <div class="h-px w-16 bg-gray-300"></div>
+            <div class="w-2 h-2 rounded-full bg-indigo-600"></div>
+            <div class="h-px w-16 bg-gray-300"></div>
+        </div>
+
+        <!-- 引用 - 简化 -->
+        <blockquote class="quote-wrapper max-w-2xl mx-auto mb-12">
+            <p class="quote-text-enhanced" data-lang-key="explore_quote">
+                "代码是诗歌，调试是冥想，创造是永恒的追求。"
+            </p>
+        </blockquote>
+
+<!-- 统计数字 - 动态居中版本 -->
+        <div class="explore-stats grid grid-cols-2 sm:grid-cols-4 gap-6 justify-items-center max-w-4xl mx-auto">
+            
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                </div>
+                <div class="stat-number">10+</div>
+                <div class="stat-label">技术笔记</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                    </svg>
+                </div>
+                <div class="stat-number">2+</div>
+                <div class="stat-label">开源项目</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                    </svg>
+                </div>
+                <div class="stat-number">2K+</div>
+                <div class="stat-label">代码提交</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                </div>
+                <div class="stat-number">365</div>
+                <div class="stat-label">持续学习</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- 卡片网格容器 -->
+<div class="cards-grid grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto mb-12 px-4">
+    
+    <!-- ========== 笔记入口卡片 ========== -->
+    <article class="entry-card card-float-animation" id="note-entry">
+        <div class="card-content-wrapper">
+            
+            <!-- 顶部标签 -->
+            <div class="card-badge">
+                <span class="badge-dot"></span>
+                <span>持续更新</span>
+            </div>
+
+            <!-- 图标 -->
+            <div class="card-icon-wrapper">
+                <div class="icon-circle">
+                    <div class="icon-emoji">📚</div>
+                </div>
+            </div>
+
+            <!-- 内容 -->
+            <div class="card-text-content">
+                <h2 class="card-title" data-lang-key="notes_title">学习笔记</h2>
+                <p class="card-description" data-lang-key="notes_desc">
+                    记录我的技术成长、思考与发现。深入探索编程世界，分享实用经验。
+                </p>
+
+                <!-- 统计 -->
+                <div class="card-stats">
+                    <div class="stat-item-mini">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        <span>10+ 篇文章</span>
+                    </div>
+                    <div class="stat-item-mini">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span>持续更新...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 按钮 -->
+            <a href="notes.html" class="card-cta-button" data-lang-key="view_notes">
+                <span class="button-text">查看笔记</span>
+                <svg class="button-arrow w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </a>
+        </div>
+    </article>
+
+    <!-- ========== 项目入口卡片 ========== -->
+    <article class="entry-card card-float-animation" id="project-entry">
+        <div class="card-content-wrapper">
+            
+            <!-- 顶部标签 -->
+            <div class="card-badge badge-purple">
+                <span class="badge-dot"></span>
+                <span>项目展示</span>
+            </div>
+
+            <!-- 图标 -->
+            <div class="card-icon-wrapper">
+                <div class="icon-circle icon-circle-purple">
+                    <div class="icon-emoji">🚀</div>
+                </div>
+            </div>
+
+            <!-- 内容 -->
+            <div class="card-text-content">
+                <h2 class="card-title" data-lang-key="projects_title">项目展示</h2>
+                <p class="card-description" data-lang-key="projects_desc">
+                    我构建和参与过的项目集合。从创意到实现，见证每个项目的成长。
+                </p>
+
+                <!-- 统计 -->
+                <div class="card-stats">
+                    <div class="stat-item-mini">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                        </svg>
+                        <span>2+ 个项目</span>
+                    </div>
+                    <div class="stat-item-mini">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+                        </svg>
+                        <span>高质量代码</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 按钮 -->
+            <a href="projects.html" class="card-cta-button button-purple" data-lang-key="view_projects">
+                <span class="button-text">浏览项目</span>
+                <svg class="button-arrow w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+            </a>
+        </div>
+    </article>
+
+</div>
+</main>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/i18n.js"></script>
+</body>
+</html>
